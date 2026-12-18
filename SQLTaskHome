@@ -1,0 +1,108 @@
+create table students(
+    id serial,
+    name varchar(100)
+);
+drop table students;
+create table teachers(
+    id serial,
+    name varchar(100)
+);
+create table courses(
+    id serial,
+    name varchar(100)
+);
+create table groups(
+    id serial,
+    name varchar(100)
+);
+create table subjects(
+    id serial,
+    name varchar(100)
+);
+create table books(
+    id serial,
+    name varchar(100)
+);
+create table authors(
+    id serial,
+    name varchar(100)
+);
+create table publishers(
+    id serial,
+    name varchar(100)
+);
+create table clients(
+    id serial,
+    name varchar(100)
+);
+create table orders(
+    id serial,
+    name varchar(100)
+);
+create table products(
+    id serial,
+    name varchar(100)
+);
+create table categories(
+    id serial,
+    name varchar(100)
+);
+create table employees(
+    id serial,
+    name varchar(100)
+);
+create table departments(
+    id serial,
+    name varchar(100)
+);
+create table cities(
+    id serial,
+    name varchar(100)
+);
+create table countries(
+    id serial,
+    name varchar(100)
+);
+create table cars(
+    id serial,
+    name varchar(100)
+);
+create table brands(
+    id serial,
+    name varchar(100)
+);
+create table hospitals(
+    id serial,
+    name varchar(100)
+);
+create table doctors(
+    id serial,
+    name varchar(100)
+);
+alter table students
+    add column age integer,
+    add column email varchar(50);
+alter table books add column price numeric;
+alter table employees add column salary numeric;
+alter table cars add column production_year integer;
+alter table clients add column phone_number varchar(30);
+alter table countries add column population bigint;
+alter table groups add column students_quantity smallint;
+alter table teachers add column lessons text[];
+alter table hospitals add column address varchar(100);
+alter table authors add column books text[];
+alter table students rename column email to mail;
+alter table cars rename column production_year to year;
+alter table groups rename column students_quantity to student_count;
+alter table students drop column mail;
+alter table books drop column name;
+alter table hospitals drop column address;
+alter table employees drop column salary;
+alter table groups drop column student_count;
+drop table brands;
+drop table orders;
+drop table cities;
+drop table departments;
+drop table categories;
+drop table cars;
+
